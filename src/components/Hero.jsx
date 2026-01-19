@@ -1,9 +1,11 @@
+import meImage from "../assets/mevector.jpg";
+
 function Hero() {
   return (
     <section className="hero">
       <div className="hero-inner">
         <div className="hero-image">
-        <img src="/src/assets/mevector.jpg" alt="Azimusshan Siddiqui" />
+        <img src={meImage} alt="Azimusshan Siddiqui" />
         </div>
 
         <div className="hero-text">
